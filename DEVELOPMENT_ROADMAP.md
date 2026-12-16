@@ -1,0 +1,25 @@
+# GymSphere Development Roadmap
+
+- **Phase 1: Project Foundation & Security** *(Current — Completed)*
+  - Next.js + TypeScript + Tailwind CSS setup
+  - Reusable design system (Button, Card, Input, Navbar, Footer, Dark/Light theme)
+  - GymSphere SaaS landing page
+  - Supabase SSR/Admin client setup & multi-tenant middleware
+  - Initial PostgreSQL schema & Row Level Security (RLS) migration
+- **Phase 2: Authentication & Super Admin Panel** *(Next)*
+  - Supabase Auth login/signup flows
+  - Super Admin dashboard (`/admin`) to create, activate, and deactivate gyms
+  - Website template management & gym owner assignment
+- **Phase 3: Gym Owner Dashboard (Core Operations)**
+  - Gym profile & branding settings
+  - Member CRUD, plan assignment, and expiry tracking
+  - Payment tracking (Paid, Pending, Overdue) & Attendance check-ins
+  - Staff management & Enquiry inbox
+- **Phase 4: Public White-Label Websites**
+  - Subdomain & slug routing (`/site/[slug]`)
+  - Responsive SEO-friendly pages (Home, About, Facilities, Trainers, Plans, Gallery, Contact)
+  - Public enquiry & membership registration forms
+- **Phase 5: Analytics, Custom Domains & Payments**
+  - Revenue & retention charts
+  - Custom domain resolution
+  - Razorpay integration
